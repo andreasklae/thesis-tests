@@ -1,0 +1,42 @@
+{
+  "response": {
+    "text": "Akershus festning er et av de mest betydningsfulle festningsanleggene i Norge, beliggende i sentrum av Oslo. Her er noen viktige aspekter ved Akershus festning:\n\n1. **Historie og Arkitektur**: Festningen ble påbegynt av kong Håkon V rundt år 1300 som et forsvarsverk mot angrep. Den har siden vært et sentralt element i Norges historie, både som kongelig residens og militær festning.\n\n2. **Bruk**: Akershus har tjent som slott, militær festning og fengsel gjennom tidene. Under andre verdenskrig ble festningen brukt som rettersted, og det finnes et minnesmerke for de henrettede der.\n\n3. **Kulturminne**: Akershus festning er et vernet kulturminne, forvaltet av Forsvarsdepartementet i samarbeid med Forsvarsbygg. Det er et populært turistmål med museer og offentlig tilgang til deler av området.\n\n4. **Museer**: Festningen huser flere museer, inkludert Forsvarsmuseet, som tilbyr innsikt i norsk forsvarshistorie og festningens rolle gjennom tidene.\n\n5. **Beliggenhet**: Festningen er plassert strategisk ved Oslofjorden, og har vært vitne til mange historiske begivenheter, inkludert beleiringer og militære aksjoner.\n\nAkershus festning er et levende stykke norgeshistorie, som fortsatt spiller en viktig rolle både kulturelt og historisk i Norge.",
+    "summary": null
+  },
+  "sources": [
+    {
+      "title": "Akershus slott og festning – Store norske leksikon",
+      "url": "https://snl.no/Akershus_slott_og_festning",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Akershus landsfengsel – Store norske leksikon",
+      "url": "https://snl.no/Akershus_landsfengsel",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "beleiringen av Akershus festning - 1716 – Store norske leksikon",
+      "url": "https://snl.no/beleiringen_av_Akershus_festning_-_1716",
+      "provider": "snl",
+      "snippet": null
+    }
+  ],
+  "locations": [],
+  "related_queries": [],
+  "metadata": {
+    "tools_used": [
+      "snl-search",
+      "wikipedia-search",
+      "riksantikvaren-search-text"
+    ],
+    "providers_consulted": [
+      "wikipedia",
+      "snl",
+      "riksantikvaren"
+    ],
+    "processing_time_ms": 258417,
+    "model": "gpt-4o"
+  }
+}

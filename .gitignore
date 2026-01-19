@@ -1,0 +1,49 @@
+# API Keys and Secrets
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+**/config/secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs (keep structured test logs, exclude debug logs)
+*.log
+!**/reports/**/*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Node modules (if any frontend testing)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# OS
+Thumbs.db

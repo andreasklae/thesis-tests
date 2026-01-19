@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-01-19T18:23:28.125903",
+  "total_tests": 5,
+  "passed": 3,
+  "failed": 2,
+  "average_response_time": 123.21454157829285,
+  "results": [
+    {
+      "id": "01",
+      "name": "akershus_festning",
+      "query": "Hva er Akershus festning?",
+      "passed": true,
+      "elapsed": 259.1227810382843
+    },
+    {
+      "id": "02",
+      "name": "royal_palace",
+      "query": "What is the Royal Palace in Oslo?",
+      "passed": false,
+      "elapsed": 49.6249577999115
+    },
+    {
+      "id": "03",
+      "name": "bryggen_bergen",
+      "query": "Hva kan du fortelle meg om Bryggen i Bergen?",
+      "passed": true,
+      "elapsed": 52.98400902748108
+    },
+    {
+      "id": "04",
+      "name": "stavkirker",
+      "query": "Finn stavkirker i Norge",
+      "passed": false,
+      "elapsed": 65.66573905944824
+    },
+    {
+      "id": "05",
+      "name": "oslo_centrum_nearby",
+      "query": "Hva finnes av kulturminner i nærheten av Oslo sentrum?",
+      "passed": true,
+      "elapsed": 188.6752209663391
+    }
+  ]
+}

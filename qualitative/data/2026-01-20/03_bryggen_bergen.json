@@ -1,0 +1,42 @@
+{
+  "response": {
+    "text": "Bryggen i Bergen er et historisk område med stor kulturell betydning, som består av 61 gamle trehus. Her er noen fakta om Bryggen:\n\n1. **Historisk betydning**: Bryggen har vært et viktig handelsknutepunkt mellom Norge og utlandet siden middelalderen. Fra 1350 til 1754 var området et sentralt sted for Hansaforbundets handelsvirksomhet.\n\n2. **Byggekunst**: Etter en stor bybrann i 1702 ble trehusene på Bryggen gjenoppbygd etter den opprinnelige planen. Området har bevart sin historiske struktur med samme gateoppsett som opprinnelig.\n\n3. **Verdensarv**: Bryggen er oppført på UNESCOs verdensarvliste, noe som understreker dens betydning som kulturminne.\n\n4. **Utgravning og bevaring**: Asbjørn Herteig ledet omfattende utgravninger av Bryggen fra 1955 til 1989 og spilte en stor rolle i bevaringen av området.\n\n5. **Turistattraksjon**: I dag er Bryggen en populær turistattraksjon som tilbyr både kulturelle opplevelser og innsikt i Bergens historie.\n\nBryggen er en del av Bergen kommune i Vestland fylke og er et område med stor historisk og kulturell verdi.",
+    "summary": null
+  },
+  "sources": [
+    {
+      "title": "Bryggen i Bergen – Store norske leksikon",
+      "url": "https://snl.no/Bryggen_i_Bergen",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Bryggen i Bergen – Store norske leksikon",
+      "url": "https://lille.snl.no/Bryggen_i_Bergen",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Bergen - historie – Store norske leksikon",
+      "url": "https://snl.no/Bergen_-_historie",
+      "provider": "snl",
+      "snippet": null
+    }
+  ],
+  "locations": [],
+  "related_queries": [],
+  "metadata": {
+    "tools_used": [
+      "snl-search",
+      "wikipedia-search",
+      "riksantikvaren-search-text"
+    ],
+    "providers_consulted": [
+      "wikipedia",
+      "snl",
+      "riksantikvaren"
+    ],
+    "processing_time_ms": 52945,
+    "model": "gpt-4o"
+  }
+}

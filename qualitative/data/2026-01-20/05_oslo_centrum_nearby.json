@@ -1,0 +1,39 @@
+{
+  "response": {
+    "text": "Her er noen interessante kulturminner og brukerminner i nærheten av Oslo sentrum:\n\n1. **Stortinget**: Ferdigstilt i 1866, Stortinget er en viktig nasjonal symbolbygg. Det ble designet av den svenske arkitekten Emil Victor Langlet. Ligger cirka 666 meter fra sentrum.\n\n2. **Freiaklokken**: Byens første elektriske lysreklame ble tent lille julaften i 1909. Ligger cirka 567 meter fra sentrum.\n\n3. **Christian Lofthus sitt gravsted**: Kristian Jensen Lofthus var en kjent leder av Lofthusreisingen, det største bondeopprøret i Norge under dansk styre. Ligger cirka 489 meter fra sentrum.\n\n4. **Konene ved vannposten skulptur**: En skulptur som minnes nabolagets arbeiderklassefortid. Ligger cirka 1.3 km fra sentrum.\n\n5. **Monument over Peter Blankenborg Prydz**: Et sandsteinsmonument fra 1786 til ære for lederen av Krigsskolen fra 1770-1782. Ligger cirka 1.1 km fra sentrum.\n\n6. **Oslo Vestbanestasjon**: Opprinnelig jernbanestasjon for Drammenbanen, Vestfoldbanen og Sørlandsbanen, nå Nobels Fredssenter. Ligger cirka 1.4 km fra sentrum.\n\nDisse stedene gir et innblikk i både Oslo bys historiske utvikling og kulturhistoriske elementer.",
+    "summary": null
+  },
+  "sources": [
+    {
+      "title": "Stortinget – Kulturminnesøk",
+      "url": "https://www.kulturminnesok.no/kart/?id=002821b4-c223-11eb-a3a5-005056bf50a4",
+      "provider": "riksantikvaren",
+      "snippet": null
+    },
+    {
+      "title": "Nettstasjon nedstigningstårn Løvenskiolds - Balders gate – Kulturminnesøk",
+      "url": "https://www.kulturminnesok.no/kart/?id=03edfb39-9caa-11ed-920f-005056bf50a4",
+      "provider": "riksantikvaren",
+      "snippet": null
+    },
+    {
+      "title": "Freiaklokken – Kulturminnesøk",
+      "url": "https://www.kulturminnesok.no/kart/?id=0e891188-ed59-11f0-9b5e-005056bf50a4",
+      "provider": "riksantikvaren",
+      "snippet": null
+    }
+  ],
+  "locations": [],
+  "related_queries": [],
+  "metadata": {
+    "tools_used": [
+      "arcgis-nearby",
+      "riksantikvaren-nearby"
+    ],
+    "providers_consulted": [
+      "riksantikvaren"
+    ],
+    "processing_time_ms": 188634,
+    "model": "gpt-4o"
+  }
+}

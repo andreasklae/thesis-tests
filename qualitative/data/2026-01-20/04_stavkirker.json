@@ -1,0 +1,54 @@
+{
+  "response": {
+    "text": "Her er en oversikt over noen av de mest kjente stavkirkene i Norge:\n\n1. **Urnes stavkirke**: Den eldste stavkirken i Norge, beliggende i Luster kommune, Sogn og Fjordane. Urnes stavkirke er på UNESCOs verdensarvliste.\n\n2. **Borgund stavkirke**: Beliggende i Lærdal kommune, er Borgund stavkirke en av de best bevarte stavkirkene fra middelalderen.\n\n3. **Heddal stavkirke**: Den største stavkirken i Norge, beliggende i Notodden kommune, Telemark.\n\n4. **Kvernes stavkirke**: En av de yngste stavkirkene, beliggende på Averøy i Møre og Romsdal.\n\n5. **Fantoft stavkirke**: Opprinnelig fra Sogn, men flyttet til Bergen. Kirken ble gjenoppbygget etter en brann i 1992.\n\n6. **Høyjord stavkirke**: Den eneste stavkirken i Vestfold, og en av de få stavkirkene som fortsatt er i bruk som sognekirke.\n\nFor en mer detaljert liste kan du sjekke Wikipedia-artikkelen \"Liste over stavkirker i Norge\", som gir en oversikt over alle de 28 bevarte stavkirkene fra middelalderen.",
+    "summary": null
+  },
+  "sources": [
+    {
+      "title": "Urnes stavkirke – Store norske leksikon",
+      "url": "https://snl.no/Urnes_stavkirke",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "stavkirke – Store norske leksikon",
+      "url": "https://snl.no/stavkirke",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Høyjord stavkirke – Store norske leksikon",
+      "url": "https://snl.no/H%C3%B8yjord_stavkirke",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Gyland gamle kirkested – Kulturminnesøk",
+      "url": "https://kulturminnesok.no/ra/lokalitet/103729",
+      "provider": "riksantikvaren",
+      "snippet": null
+    },
+    {
+      "title": "Kyrudalen kirkested – Kulturminnesøk",
+      "url": "https://kulturminnesok.no/ra/lokalitet/10559",
+      "provider": "riksantikvaren",
+      "snippet": null
+    }
+  ],
+  "locations": [],
+  "related_queries": [],
+  "metadata": {
+    "tools_used": [
+      "snl-search",
+      "wikipedia-search",
+      "riksantikvaren-search-text"
+    ],
+    "providers_consulted": [
+      "wikipedia",
+      "snl",
+      "riksantikvaren"
+    ],
+    "processing_time_ms": 65630,
+    "model": "gpt-4o"
+  }
+}

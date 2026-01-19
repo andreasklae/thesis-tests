@@ -1,0 +1,42 @@
+{
+  "response": {
+    "text": "1. **Det kongelige slott**: Det kongelige slott i Oslo er hovedresidens for Norges konge og et sentralt symbol på det norske monarkiet. Slottet fungerer som arbeidsplass for kongehuset og er et viktig kulturelt landemerke i byen.\n\n2. **Historisk bakgrunn**: Slottet ble oppført som kongebolig under kongene Karl Johan og Oscar I i årene 1825–1848. Den første grunnsteinen ble nedlagt i 1825, og slottet har siden vært omgitt av Slottsparken, som dekker et totalt areal på rundt 22 hektar.\n\n3. **Arkitekten**: Hans Ditlev Franciscus von Linstow var arkitekten bak slottet, slottsparken og Karl Johans gate. Han studerte tegning og maling ved Det kongelige danske kunstakademi i København.\n\n4. **Kulturminne**: Det kongelige slott er registrert som et kulturminne i Oslo med ID 85500. Det er en del av Norges nasjonale kulturarv og er åpent for besøkende om sommeren.\n\nSlottet er en markant del av Oslo sentrum, med sin beliggenhet ved slutten av Karl Johans gate, og er omgitt av slottsparken, som er åpen for publikum hele året.",
+    "summary": null
+  },
+  "sources": [
+    {
+      "title": "Slottet – Store norske leksikon",
+      "url": "https://snl.no/Slottet",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Sonja - dronning – Store norske leksikon",
+      "url": "https://snl.no/Sonja_-_dronning",
+      "provider": "snl",
+      "snippet": null
+    },
+    {
+      "title": "Christian Skredsvig – Store norske leksikon",
+      "url": "https://snl.no/Christian_Skredsvig",
+      "provider": "snl",
+      "snippet": null
+    }
+  ],
+  "locations": [],
+  "related_queries": [],
+  "metadata": {
+    "tools_used": [
+      "wikipedia-search",
+      "snl-search",
+      "riksantikvaren-search-text"
+    ],
+    "providers_consulted": [
+      "wikipedia",
+      "snl",
+      "riksantikvaren"
+    ],
+    "processing_time_ms": 49586,
+    "model": "gpt-4o"
+  }
+}
